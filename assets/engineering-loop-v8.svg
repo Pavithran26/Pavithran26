@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-labelledby="title desc">
+<title id="title">Engineering loop: discover, design, integrate, deliver</title>
+<desc id="desc">An animated orbital engineering workflow connecting users, systems, intelligence and delivery.</desc>
+<defs>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E56C7D"/><stop offset=".48" stop-color="#42D99A"/><stop offset="1" stop-color="#8EF0C2"/></linearGradient>
+ <radialGradient id="bg"><stop stop-color="#17352A"/><stop offset="1" stop-color="#0B1512"/></radialGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1120" height="248" rx="18" fill="#0C1714"/>
+<path d="M0 0H1120" stroke="#2E7354" stroke-width="2"/>
+<path d="M124 112H996" stroke="#315B48" stroke-width="2" stroke-dasharray="7 9"/>
+<path d="M124 112H996" stroke="url(#line)" stroke-width="2" stroke-dasharray="34 838" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="872;0" dur="5s" repeatCount="indefinite"/></path>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <g transform="translate(140 112)">
+  <circle r="47" fill="url(#bg)" stroke="#D66B7D" stroke-width="2"/><circle r="37" fill="none" stroke="#D66B7D" stroke-opacity=".3" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
+  <path d="M-16 -3l11 -12 12 12 -12 12zM-5 9l-5 9h21l-5 -9" fill="none" stroke="#F2A7B1" stroke-width="2.5" stroke-linejoin="round"/>
+  <text y="75" fill="#F3F8F4" font-size="15" font-weight="700">DISCOVER</text><text y="95" fill="#92B6A2" font-size="11">Understand the problem</text>
+ </g>
+ <g transform="translate(420 112)">
+  <circle r="47" fill="url(#bg)" stroke="#40C98D" stroke-width="2"/><circle r="37" fill="none" stroke="#40C98D" stroke-opacity=".35" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/></circle>
+  <path d="M-17 -15H17V12H-17Z M-10 -7h20 M-10 0h13 M-10 7h8" fill="none" stroke="#8CF0BF" stroke-width="2.5" stroke-linecap="round"/>
+  <text y="75" fill="#F3F8F4" font-size="15" font-weight="700">DESIGN</text><text y="95" fill="#92B6A2" font-size="11">Shape the solution</text>
+ </g>
+ <g transform="translate(700 112)">
+  <circle r="47" fill="url(#bg)" stroke="#40C98D" stroke-width="2"/><circle r="37" fill="none" stroke="#40C98D" stroke-opacity=".35" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/></circle>
+  <circle cx="-12" cy="0" r="9" fill="none" stroke="#8CF0BF" stroke-width="2.5"/><circle cx="12" cy="0" r="9" fill="none" stroke="#8CF0BF" stroke-width="2.5"/><path d="M-3 0h6" stroke="#8CF0BF" stroke-width="2.5"/>
+  <text y="75" fill="#F3F8F4" font-size="15" font-weight="700">INTEGRATE</text><text y="95" fill="#92B6A2" font-size="11">Connect systems &amp; AI</text>
+ </g>
+ <g transform="translate(980 112)">
+  <circle r="47" fill="url(#bg)" stroke="#40C98D" stroke-width="2"/><circle r="37" fill="none" stroke="#40C98D" stroke-opacity=".35" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/></circle>
+  <path d="M-17 0l12 12 23 -25" fill="none" stroke="#8CF0BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"/>
+  <text y="75" fill="#F3F8F4" font-size="15" font-weight="700">DELIVER</text><text y="95" fill="#92B6A2" font-size="11">Ship &amp; improve</text>
+ </g>
+</g>
+<circle cx="0" cy="112" r="4" fill="#A4F5CA" filter="url(#g)"><animateMotion path="M124 112H996" dur="5s" repeatCount="indefinite"/></circle>
+<text x="24" y="224" fill="#6C9C83" font-family="monospace" font-size="11" letter-spacing="2">A CONTINUOUS ENGINEERING LOOP</text>
+<text x="1096" y="224" fill="#6C9C83" font-family="monospace" font-size="11" text-anchor="end">FROM PROBLEM TO PRODUCTION</text>
+</svg>
