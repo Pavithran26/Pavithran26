@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title desc">
+<title id="title">From product problem to delivered system</title>
+<desc id="desc">An animated architecture flow showing user context, product experience, connected services, applied intelligence, data and cloud delivery.</desc>
+<defs>
+ <linearGradient id="route" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E9818E"/><stop offset=".45" stop-color="#55E8B1"/><stop offset="1" stop-color="#A48AF4"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#182A2B"/><stop offset="1" stop-color="#101A24"/></linearGradient>
+ <filter id="shine"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="290" rx="20" fill="#0B121B"/>
+<path d="M24 0H1176" stroke="#4AD9A1" stroke-opacity=".55" stroke-width="2"/>
+<text x="38" y="38" fill="#90B5A4" font-family="monospace" font-size="12" letter-spacing="2">THE DELIVERY PIPELINE / AN END-TO-END VIEW</text>
+<path d="M138 142H1062" stroke="#385A4F" stroke-width="2" stroke-dasharray="5 8"/>
+<path d="M138 142H1062" stroke="url(#route)" stroke-width="2" stroke-dasharray="30 894" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="924;0" dur="7s" repeatCount="indefinite"/></path>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <g transform="translate(138 142)">
+  <rect x="-82" y="-53" width="164" height="106" rx="14" fill="url(#panel)" stroke="#D87583" stroke-opacity=".8"/>
+  <circle cy="-20" r="11" fill="none" stroke="#F0A2AC" stroke-width="2"/>
+  <path d="M-20 13Q0 -6 20 13M-13 26H13" fill="none" stroke="#F0A2AC" stroke-width="2.5" stroke-linecap="round"/>
+  <text y="80" fill="#E8EFF0" font-size="13" font-weight="700">USER CONTEXT</text>
+  <text y="98" fill="#88A99A" font-size="10">Needs &amp; workflows</text>
+ </g>
+ <g transform="translate(370 142)">
+  <rect x="-82" y="-53" width="164" height="106" rx="14" fill="url(#panel)" stroke="#57DDA8" stroke-opacity=".8"/>
+  <rect x="-24" y="-32" width="48" height="34" rx="4" fill="none" stroke="#8CF0BF" stroke-width="2"/>
+  <path d="M-15 -22H15M-15 -12H6M-15 -2H10" stroke="#8CF0BF" stroke-width="2" stroke-linecap="round"/>
+  <text y="80" fill="#E8EFF0" font-size="13" font-weight="700">EXPERIENCE</text>
+  <text y="98" fill="#88A99A" font-size="10">Frontend &amp; product</text>
+ </g>
+ <g transform="translate(602 142)">
+  <rect x="-82" y="-53" width="164" height="106" rx="14" fill="url(#panel)" stroke="#57DDA8" stroke-opacity=".8"/>
+  <circle cx="-15" cy="-15" r="12" fill="none" stroke="#8CF0BF" stroke-width="2.5"/><circle cx="15" cy="-15" r="12" fill="none" stroke="#8CF0BF" stroke-width="2.5"/><path d="M-3 -15H3" stroke="#8CF0BF" stroke-width="2.5"/>
+  <text y="80" fill="#E8EFF0" font-size="13" font-weight="700">SERVICES</text>
+  <text y="98" fill="#88A99A" font-size="10">APIs &amp; integration</text>
+ </g>
+ <g transform="translate(834 142)">
+  <rect x="-82" y="-53" width="164" height="106" rx="14" fill="url(#panel)" stroke="#A48AF4" stroke-opacity=".85"/>
+  <path d="M-26 -7L-13 -22L0 -7L13 -22L26 -7M-26 12L-13 -3L0 12L13 -3L26 12" fill="none" stroke="#C7B8FF" stroke-width="2.5" stroke-linejoin="round"/>
+  <text y="80" fill="#E8EFF0" font-size="13" font-weight="700">INTELLIGENCE</text>
+  <text y="98" fill="#A79CCB" font-size="10">AI, retrieval &amp; data</text>
+ </g>
+ <g transform="translate(1062 142)">
+  <rect x="-82" y="-53" width="164" height="106" rx="14" fill="url(#panel)" stroke="#57DDA8" stroke-opacity=".8"/>
+  <path d="M-22 2Q-30 -18 -9 -22Q3 -39 17 -19Q37 -17 28 3Q25 12 10 12H-12Q-27 12 -22 2Z" fill="none" stroke="#8CF0BF" stroke-width="2.5"/>
+  <path d="M0 -5V20M-8 12L0 20L8 12" fill="none" stroke="#8CF0BF" stroke-width="2.5" stroke-linecap="round"/>
+  <text y="80" fill="#E8EFF0" font-size="13" font-weight="700">DELIVERY</text>
+  <text y="98" fill="#88A99A" font-size="10">Cloud &amp; iteration</text>
+ </g>
+</g>
+<circle cx="138" cy="142" r="4.5" fill="#EFA0AA" filter="url(#shine)"><animateMotion path="M0 0H924" dur="7s" repeatCount="indefinite"/></circle>
+<text x="38" y="264" fill="#739985" font-family="monospace" font-size="11" letter-spacing="1.5">REAL USERS</text>
+<text x="1162" y="264" fill="#739985" font-family="monospace" font-size="11" text-anchor="end" letter-spacing="1.5">WORKING SOFTWARE</text>
+</svg>
