@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="540" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
+<title id="title">Pavithran S. — Forward Deployed Engineer</title>
+<desc id="desc">A cinematic midnight engineering scene with luminous emerald and violet orbital paths around a three-dimensional systems cube, alongside Pavithran's engineering identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B14"/><stop offset=".52" stop-color="#101A26"/><stop offset="1" stop-color="#0B1B19"/></linearGradient>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B6FFE0"/><stop offset=".45" stop-color="#43DDA4"/><stop offset="1" stop-color="#1F806D"/></linearGradient>
+  <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D9B79"/><stop offset="1" stop-color="#0D3F3A"/></linearGradient>
+  <linearGradient id="right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8066C9"/><stop offset="1" stop-color="#28264D"/></linearGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E9818E"/><stop offset=".5" stop-color="#5AE8B1"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#37DCA0" stop-opacity=".25"/><stop offset=".5" stop-color="#8B77E8" stop-opacity=".09"/><stop offset="1" stop-color="#0C1721" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#B9D8D1" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="glass"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<rect width="1440" height="540" rx="26" fill="url(#bg)"/>
+<rect width="1440" height="540" rx="26" fill="url(#grid)"/>
+<circle cx="1070" cy="275" r="360" fill="url(#aura)"/>
+<path d="M0 7H1440" stroke="url(#stroke)" stroke-width="5"/>
+<path d="M52 76h34" stroke="#E9818E" stroke-width="4" stroke-linecap="round"/>
+<path d="M96 76h34" stroke="#50E3AA" stroke-width="4" stroke-linecap="round"/>
+<text x="54" y="119" fill="#93BBAA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING / PRODUCT / APPLIED AI</text>
+<text x="46" y="217" fill="#F4F8FC" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="900" letter-spacing="-4">PAVITHRAN S.</text>
+<text x="56" y="273" fill="#58E9B0" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700">Forward Deployed Engineer</text>
+<text x="57" y="314" fill="#C5D6D7" font-family="Arial,Helvetica,sans-serif" font-size="20">Software Engineer  /  Owlsure</text>
+<text x="57" y="386" fill="#EEF5F1" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="600">From Interface to Intelligence.</text>
+<text x="58" y="423" fill="#86A99A" font-family="Arial,Helvetica,sans-serif" font-size="16">I connect product thinking, full-stack systems and applied AI.</text>
+<path d="M58 462H520" stroke="#385346" stroke-width="1.5"/>
+<text x="58" y="493" fill="#8AB39D" font-family="monospace" font-size="12" letter-spacing="2.5">DISCOVER  →  DESIGN  →  INTEGRATE  →  DELIVER</text>
+
+<!-- A floating system cube, with three visible planes -->
+<g transform="translate(1080 270)">
+  <ellipse cx="0" cy="174" rx="180" ry="30" fill="#2CE2A1" opacity=".12" filter="url(#shadow)"/>
+  <ellipse rx="238" ry="102" fill="none" stroke="#4FE6B0" stroke-opacity=".50" stroke-width="1.8" transform="rotate(-24)"/>
+  <ellipse rx="212" ry="125" fill="none" stroke="#A48AF4" stroke-opacity=".48" stroke-width="1.6" transform="rotate(54)"/>
+  <ellipse rx="164" ry="70" fill="none" stroke="#E9818E" stroke-opacity=".32" stroke-width="1.2" transform="rotate(86)"/>
+  <g transform="rotate(-24)"><circle cx="238" cy="0" r="7" fill="#68F2B8" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/></g>
+  <g transform="rotate(54)"><circle cx="212" cy="0" r="5.5" fill="#B09BFF" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/></g>
+  <g transform="rotate(86)"><circle cx="164" cy="0" r="4.5" fill="#F29AA4"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/></g>
+
+  <circle r="130" fill="#071712" opacity=".72" stroke="#4FE6B0" stroke-opacity=".36"/>
+  <circle r="113" fill="none" stroke="#A48AF4" stroke-opacity=".22" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/></circle>
+
+  <!-- top face -->
+  <path d="M0 -104L105 -44L0 17L-105 -44Z" fill="url(#top)" stroke="#C9FFE8" stroke-opacity=".9" stroke-width="1.8"/>
+  <path d="M-105 -44L0 17V138L-105 76Z" fill="url(#left)" stroke="#70EAC0" stroke-opacity=".8" stroke-width="1.8"/>
+  <path d="M0 17L105 -44V76L0 138Z" fill="url(#right)" stroke="#C0B2FF" stroke-opacity=".75" stroke-width="1.8"/>
+  <path d="M-73 -45L0 -85L72 -45L0 -4Z" fill="#EDFFF6" fill-opacity=".16"/>
+  <path d="M-62 -42L0 -77L61 -42L0 -8Z" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1.2"/>
+  <text x="0" y="-32" fill="#F7FFFB" font-family="monospace" font-size="19" font-weight="700" text-anchor="middle">P26</text>
+  <path d="M-74 21V62M-55 31V74M-36 42V84" stroke="#9AF4D1" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M24 48L72 20M24 66L72 38M24 84L72 56" stroke="#D1C7FF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="0" cy="17" r="5" fill="#F5FFF9" filter="url(#glow)"/>
+  <path d="M0 -145V-128M0 160V178M-152 0H-134M134 0H152" stroke="#6BE8B5" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="-152" cy="0" r="3" fill="#E9818E"/><circle cx="152" cy="0" r="3" fill="#A48AF4"/>
+</g>
+
+<!-- Floating capability panels -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <g transform="translate(786 66)">
+  <rect width="142" height="42" rx="10" fill="#101E29" fill-opacity=".92" stroke="#5BDFA9" stroke-opacity=".68"/>
+  <circle cx="18" cy="21" r="4" fill="#5CE6B1"/><text x="32" y="26" fill="#D8F9E9" font-size="12" font-weight="700" letter-spacing="1">INTERFACES</text>
+  <animateTransform attributeName="transform" type="translate" values="786 66;786 58;786 66" dur="7s" repeatCount="indefinite"/>
+ </g>
+ <g transform="translate(1220 150)">
+  <rect width="112" height="42" rx="10" fill="#101E29" fill-opacity=".92" stroke="#A48AF4" stroke-opacity=".75"/>
+  <circle cx="18" cy="21" r="4" fill="#A48AF4"/><text x="32" y="26" fill="#E6DFFF" font-size="12" font-weight="700" letter-spacing="1">SYSTEMS</text>
+  <animateTransform attributeName="transform" type="translate" values="1220 150;1220 160;1220 150" dur="8s" repeatCount="indefinite"/>
+ </g>
+ <g transform="translate(1224 365)">
+  <rect width="112" height="42" rx="10" fill="#101E29" fill-opacity=".92" stroke="#E9818E" stroke-opacity=".7"/>
+  <circle cx="18" cy="21" r="4" fill="#E9818E"/><text x="32" y="26" fill="#FFE3E6" font-size="12" font-weight="700" letter-spacing="1">INTELLIGENCE</text>
+  <animateTransform attributeName="transform" type="translate" values="1224 365;1224 356;1224 365" dur="7.5s" repeatCount="indefinite"/>
+ </g>
+ <g transform="translate(798 412)">
+  <rect width="102" height="42" rx="10" fill="#101E29" fill-opacity=".92" stroke="#5BDFA9" stroke-opacity=".65"/>
+  <circle cx="18" cy="21" r="4" fill="#5CE6B1"/><text x="32" y="26" fill="#D8F9E9" font-size="12" font-weight="700" letter-spacing="1">CLOUD</text>
+  <animateTransform attributeName="transform" type="translate" values="798 412;798 420;798 412" dur="8.5s" repeatCount="indefinite"/>
+ </g>
+</g>
+<path d="M0 526H1440" stroke="url(#stroke)" stroke-opacity=".7" stroke-width="2"/>
+</svg>
