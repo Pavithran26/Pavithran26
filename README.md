@@ -1,136 +1,169 @@
-<!-- Pavithran S. | FDE Engineering Profile v8 | graphite + emerald -->
+<!-- Pavithran S. | FDE Engineering Profile v9 | Midnight / Emerald / Violet -->
 <div align="center">
 
-<img src="./assets/profile-header-v8.svg" width="100%" alt="Pavithran S. — Forward Deployed Engineer" />
+<img src="./assets/fde-universe-v9.svg" width="100%" alt="Pavithran S. — Forward Deployed Engineer, with a three-dimensional engineering systems visual" />
 
 <br />
 
-<a href="https://www.pavithran26.net/"><img src="https://img.shields.io/badge/Portfolio-Explore-22C983?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/pavithran26s/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Pavithran26"><img src="https://img.shields.io/badge/GitHub-Follow-202B26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:pavithran2004cs@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D65C70?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.pavithran26.net/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-56E8AE?style=for-the-badge&logo=vercel&logoColor=07130F" alt="Explore portfolio" /></a>
+<a href="https://www.linkedin.com/in/pavithran26s/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-8C7CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/Pavithran26"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-263442?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" /></a>
+<a href="mailto:pavithran2004cs@gmail.com"><img src="https://img.shields.io/badge/CONTACT-DF7182?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" /></a>
 
 </div>
 
-## About
-
-I'm **Pavithran S.** — a **Forward Deployed Engineer (FDE)** and Software Engineer at **Owlsure**.
-
-I work across the product boundary: understanding real user problems, building interfaces and APIs, integrating applied AI, and taking software through deployment. I enjoy connecting systems that need to work together in the real world.
-
-**My engineering focus:** Full-stack development · Applied AI / RAG · API & system integration · Cloud delivery.
-
-<div align="center">
-  <sub>FROM INTERFACE TO INTELLIGENCE · FROM PROBLEM TO PRODUCTION</sub>
-</div>
-
-## How I engineer
-
-<div align="center">
-  <img src="./assets/engineering-loop-v8.svg" width="100%" alt="Animated engineering loop: discover, design, integrate and deliver" />
-</div>
-
-I aim to keep the full delivery loop connected: understand the workflow first, shape a useful solution, integrate the right services, and improve it from real usage.
-
-## Selected projects
+<br />
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://clansure.vercel.app/">ClanSure</a></h3>
-<p>Family insurance management for policy visibility, renewals, member coverage and document intelligence.</p>
-<p><strong>Engineering:</strong> React · ASP.NET Core 8 · FastAPI / RAG · PostgreSQL · AWS S3</p>
-<p>
-<a href="https://clansure.vercel.app/"><img src="https://img.shields.io/badge/Live_App-22A879?style=flat-square&logo=vercel&logoColor=white" alt="ClanSure live app" /></a>
-<a href="https://github.com/Pavithran26/CLANSURE"><img src="https://img.shields.io/badge/Source-202B26?style=flat-square&logo=github&logoColor=white" alt="ClanSure source" /></a>
-</p>
+<td width="62%" valign="middle">
+
+### I build where product meets engineering.
+
+I'm **Pavithran S.**, a **Forward Deployed Engineer (FDE)** and Software Engineer at **Owlsure**.
+
+I work across the full delivery path: understand a real-world problem, translate it into a usable product, connect APIs and data, integrate applied AI where it adds value, and ship the system.
+
 </td>
-<td width="50%" valign="top">
-<h3><a href="https://gt-companion.vercel.app/">GT Companion</a></h3>
-<p>A graduate-trainee knowledge base for sharing notes, guides, documents and learning resources across batches.</p>
-<p><strong>Focus:</strong> Knowledge workflows · Content discovery · Full-stack product development</p>
-<p>
-<a href="https://gt-companion.vercel.app/"><img src="https://img.shields.io/badge/Live_App-22A879?style=flat-square&logo=vercel&logoColor=white" alt="GT Companion live app" /></a>
-<a href="https://github.com/Pavithran26/GT-Companion"><img src="https://img.shields.io/badge/Source-202B26?style=flat-square&logo=github&logoColor=white" alt="GT Companion source" /></a>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://mycow-pavithran26.web.app/">My Cow</a></h3>
-<p>A cattle and herd-management application covering cows, calves, pregnancy and injection timelines, herd activity and farm expenses.</p>
-<p><strong>Focus:</strong> React · Firebase · Authenticated, account-owned data · Real-world workflows</p>
-<p><a href="https://mycow-pavithran26.web.app/"><img src="https://img.shields.io/badge/Live_App-22A879?style=flat-square&logo=firebase&logoColor=white" alt="My Cow live app" /></a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://owl-scout.vercel.app/">OWLScout</a></h3>
-<p>An insurance-intelligence and outreach workspace for researching regulatory authorities, licensed market registers and relevant contacts.</p>
-<p><strong>Focus:</strong> Playwright · Browser automation · Research workflows · Vercel / Render architecture</p>
-<p><a href="https://owl-scout.vercel.app/"><img src="https://img.shields.io/badge/Live_App-22A879?style=flat-square&logo=vercel&logoColor=white" alt="OWLScout live app" /></a></p>
+<td width="38%" valign="middle">
+
+**WHAT I CONNECT**
+
+- Product thinking & user workflows
+- Frontend & backend engineering
+- Applied AI, RAG & automation
+- Cloud, deployment & integration
+
 </td>
 </tr>
 </table>
 
-### More work
+## The engineering system
 
-- **[PrismIQ](https://prismiq26.vercel.app/)** — a 3D and motion-focused innovation showcase. · [Source](https://github.com/Pavithran26/PrismIQ-Portfolio)
-- **[SRK Coconut ERP](https://ranjithkumars.vercel.app/)** — business operations management.
-- **[Lcode](https://github.com/Pavithran26/Lcode)** — daily LeetCode solutions and algorithm practice in Java and Python.
+<div align="center">
+<img src="./assets/system-architecture-v9.svg" width="100%" alt="Animated engineering system from user context through experience, services, intelligence and delivery" />
+</div>
+
+I care about the connections between the pieces — not just individual screens or isolated APIs.
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+<a href="https://clansure.vercel.app/"><img src="./assets/icons/clansure-v7.svg" width="76" alt="ClanSure icon" /></a>
+
+### <a href="https://clansure.vercel.app/">ClanSure</a>
+<sub>INSURANCE · DOCUMENT INTELLIGENCE</sub>
+</div>
+
+A family insurance management platform for policy visibility, renewals, member coverage and document intelligence.
+
+**Built with:** React · ASP.NET Core 8 · FastAPI / RAG · Neon PostgreSQL · AWS S3
+
+<div align="center">
+<a href="https://clansure.vercel.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-56DDA6?style=flat-square&logo=vercel&logoColor=07130F" alt="Open ClanSure" /></a>
+<a href="https://github.com/Pavithran26/CLANSURE"><img src="https://img.shields.io/badge/SOURCE-263442?style=flat-square&logo=github&logoColor=white" alt="ClanSure source" /></a>
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+<a href="https://gt-companion.vercel.app/"><img src="./assets/icons/gt-companion-v7.svg" width="76" alt="GT Companion icon" /></a>
+
+### <a href="https://gt-companion.vercel.app/">GT Companion</a>
+<sub>KNOWLEDGE · LEARNING WORKFLOWS</sub>
+</div>
+
+A graduate-trainee knowledge hub for sharing notes, guides, documents and resources across batches.
+
+**Focus:** Knowledge discovery · Learning workflows · Full-stack product development
+
+<div align="center">
+<a href="https://gt-companion.vercel.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-56DDA6?style=flat-square&logo=vercel&logoColor=07130F" alt="Open GT Companion" /></a>
+<a href="https://github.com/Pavithran26/GT-Companion"><img src="https://img.shields.io/badge/SOURCE-263442?style=flat-square&logo=github&logoColor=white" alt="GT Companion source" /></a>
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+# 🐄
+
+### <a href="https://mycow-pavithran26.web.app/">My Cow</a>
+<sub>FARM OPERATIONS · ACCOUNT-OWNED DATA</sub>
+</div>
+
+A cattle and herd-management application covering cows, calves, pregnancy and injection timelines, herd activity and farm expenses.
+
+**Focus:** Firebase · Authenticated records · Real-world farm workflows
+
+<div align="center">
+<a href="https://mycow-pavithran26.web.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-56DDA6?style=flat-square&logo=firebase&logoColor=07130F" alt="Open My Cow" /></a>
+<a href="https://github.com/Pavithran26/my-cow-herd"><img src="https://img.shields.io/badge/REPOSITORY-263442?style=flat-square&logo=github&logoColor=white" alt="My Cow repository" /></a>
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+# 🦉
+
+### <a href="https://owl-scout.vercel.app/">OWLScout</a>
+<sub>RESEARCH · BROWSER AUTOMATION</sub>
+</div>
+
+An insurance-intelligence and outreach workspace for researching regulatory authorities, licensed market registers and relevant contacts.
+
+**Focus:** Playwright · Browser automation · Research workflows
+
+<div align="center">
+<a href="https://owl-scout.vercel.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-56DDA6?style=flat-square&logo=vercel&logoColor=07130F" alt="Open OWLScout" /></a>
+</div>
+
+</td>
+</tr>
+</table>
+
+### Other builds & engineering practice
+
+| Project | What it explores | Link |
+|---|---|---|
+| **PrismIQ** | 3D, motion and innovation showcase | [Live](https://prismiq26.vercel.app/) · [Source](https://github.com/Pavithran26/PrismIQ-Portfolio) |
+| **SRK Coconut ERP** | Business operations management | [Live](https://ranjithkumars.vercel.app/) |
+| **Lcode** | Daily algorithm practice in Java and Python | [GitHub](https://github.com/Pavithran26/Lcode) |
 
 ## Engineering toolkit
 
-I prefer showing a focused set of technologies by engineering area rather than treating every explored tool as an equal level of proficiency.
-
-### Languages
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,python,cs,cpp,c,js,ts&theme=dark&perline=7" alt="Java, Python, C sharp, C plus plus, C, JavaScript and TypeScript" />
+
+**DESIGN** &nbsp; · &nbsp; **BUILD** &nbsp; · &nbsp; **INTEGRATE** &nbsp; · &nbsp; **SHIP**
+
 </div>
 
-### Frontend & experience
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,threejs,html,css,tailwind&theme=dark&perline=7" alt="React, Next.js, Vue, Three.js, HTML, CSS and Tailwind" />
-</div>
-
-### Backend & APIs
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=dotnet,spring,nodejs,express,django,flask,fastapi&theme=dark&perline=7" alt=".NET, Spring Boot, Node.js, Express, Django, Flask and FastAPI" />
-</div>
-
-### Applied AI & data
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,mysql,firebase&theme=dark&perline=6" alt="PyTorch, TensorFlow, scikit-learn, PostgreSQL, MySQL and Firebase" />
-<br />
-<img src="https://img.shields.io/badge/RAG-198D61?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/LLM_Integration-198D61?style=flat-square" alt="LLM integration" />
-<img src="https://img.shields.io/badge/Embeddings-198D61?style=flat-square" alt="Embeddings" />
-<img src="https://img.shields.io/badge/Vector_Search-198D61?style=flat-square" alt="Vector search" />
-<img src="https://img.shields.io/badge/QLoRA-445B50?style=flat-square" alt="QLoRA" />
-<img src="https://img.shields.io/badge/Fine_Tuning-445B50?style=flat-square" alt="Fine tuning" />
-</div>
-
-### Cloud, DevOps & quality
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,linux,vercel,postman,figma&theme=dark&perline=8" alt="AWS, Azure, Docker, GitHub Actions, Linux, Vercel, Postman and Figma" />
-<br />
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
-<img src="https://img.shields.io/badge/Playwright-2E8B57?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-<img src="https://img.shields.io/badge/Render-445B50?style=flat-square&logo=render&logoColor=white" alt="Render" />
-<img src="https://img.shields.io/badge/Railway-445B50?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
-</div>
+| Area | Core technologies |
+|---|---|
+| **Languages** | Java · Python · C# · C++ · JavaScript · TypeScript · C |
+| **Frontend** | React · Next.js · Vue · Three.js · HTML · CSS · Tailwind |
+| **Backend & APIs** | .NET · Spring Boot · Node.js · Express · Django · Flask · FastAPI |
+| **Applied AI** | RAG · LLM integration · Embeddings · Vector search · Fine-tuning · QLoRA |
+| **Data** | PostgreSQL · MySQL · Firebase / Firestore · NumPy · Pandas |
+| **Cloud & DevOps** | AWS · Azure DevOps · Docker · GitHub Actions · Linux · Vercel · Render |
+| **Quality & workflow** | Playwright · Postman · Git · GitHub · Figma |
 
 <details>
-<summary><strong>Additional technologies & areas explored</strong></summary>
+<summary><strong>More technologies and areas explored</strong></summary>
 
-- **Programming / markup:** Kotlin, Dart, R, SQL, Assembly, HTML, CSS, XML, JSON, YAML.
-- **Visual / foundational programming:** Scratch.
-- **Frameworks / libraries:** Django, Flask, Spring Boot, React Native, Expo, Capacitor, Material UI, shadcn/ui.
-- **AI / ML:** NumPy, Pandas, scikit-learn, Keras, XGBoost, Matplotlib, Reinforcement Learning.
-- **Data & platforms:** Firestore, MySQL, PostgreSQL, AWS S3, Firebase Authentication.
+- **Languages / foundations:** Kotlin, Dart, R, SQL, Assembly, Scratch, XML, JSON, YAML.
+- **Frontend / mobile:** React Native, Expo, Capacitor, Material UI, shadcn/ui.
+- **AI / ML:** PyTorch, TensorFlow, scikit-learn, Keras, XGBoost, Matplotlib, Reinforcement Learning.
 - **Systems learning:** Kubernetes, Kafka, Hadoop, ZooKeeper and HDFS.
 
 </details>
@@ -142,12 +175,12 @@ I prefer showing a focused set of technologies by engineering area rather than t
 - **Software Development Intern — Cognifyz Technologies** · April–May 2025.
 - **Java Internship Training — Internship Studio** · November 2024.
 
-## GitHub activity
+## The GitHub side
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Pavithran26&show_icons=true&hide_border=true&bg_color=0D1713&title_color=57E6A5&text_color=D4E8DD&icon_color=57E6A5" height="160" alt="GitHub profile statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavithran26&layout=compact&hide_border=true&bg_color=0D1713&title_color=57E6A5&text_color=D4E8DD" height="160" alt="Most used programming languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Pavithran26&show_icons=true&hide_border=true&bg_color=0B121B&title_color=56E8AE&text_color=D7E5E1&icon_color=A48AF4" height="165" alt="GitHub profile statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavithran26&layout=compact&hide_border=true&bg_color=0B121B&title_color=56E8AE&text_color=D7E5E1" height="165" alt="Most used programming languages" />
 
 <br /><br />
 
@@ -169,10 +202,10 @@ I prefer showing a focused set of technologies by engineering area rather than t
 
 <div align="center">
 
-**From Interface to Intelligence.**
+**Build with intent. Integrate with purpose. Deliver what matters.**
 
-<a href="https://www.pavithran26.net/"><img src="https://img.shields.io/badge/Portfolio-Visit-22C983?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/pavithran26s/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:pavithran2004cs@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D65C70?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.pavithran26.net/"><img src="https://img.shields.io/badge/PORTFOLIO-56E8AE?style=flat-square&logo=vercel&logoColor=07130F" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/pavithran26s/"><img src="https://img.shields.io/badge/LINKEDIN-8C7CF6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pavithran2004cs@gmail.com"><img src="https://img.shields.io/badge/EMAIL-DF7182?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
