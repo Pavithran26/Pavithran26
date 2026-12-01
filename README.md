@@ -127,6 +127,7 @@ I prefer showing a focused set of technologies by engineering area rather than t
 <summary><strong>Additional technologies & areas explored</strong></summary>
 
 - **Programming / markup:** Kotlin, Dart, R, SQL, Assembly, HTML, CSS, XML, JSON, YAML.
+- **Visual / foundational programming:** Scratch.
 - **Frameworks / libraries:** Django, Flask, Spring Boot, React Native, Expo, Capacitor, Material UI, shadcn/ui.
 - **AI / ML:** NumPy, Pandas, scikit-learn, Keras, XGBoost, Matplotlib, Reinforcement Learning.
 - **Data & platforms:** Firestore, MySQL, PostgreSQL, AWS S3, Firebase Authentication.
