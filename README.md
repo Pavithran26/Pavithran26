@@ -18,17 +18,6 @@
 
 </div>
 
-## Explore my portfolio
-
-<div align="center">
-
-<a href="https://www.pavithran26.net/">
-  <img src="./assets/portfolio-preview.webp" width="100%" alt="Live preview of Pavithran S's Forward Deployed Engineer portfolio" />
-</a>
-
-<p><a href="https://www.pavithran26.net/"><strong>OPEN THE LIVE PORTFOLIO ↗</strong></a></p>
-
-</div>
 
 ## I build where product meets engineering
 
